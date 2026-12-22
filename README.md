@@ -62,3 +62,4 @@ Lock your speaker layout before you place anything, and keep the 360 pan view vi
 Audio Ease and 360 Pan Suite are trademarks of their respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Feature behavior can differ between versions.
 
 <!-- m:5ec2fb69dc -->
+
